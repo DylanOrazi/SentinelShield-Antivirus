@@ -3,9 +3,7 @@ Version 1.0.0
 Developed by Dylan Orazi
 Cybersecurity / Software Engineering
 
-============================================================
 PROJECT OVERVIEW
-============================================================
 
 SentinelShield Antivirus is a Windows-based cybersecurity application developed using C#, .NET 10, Windows Forms, SQLite, and Windows Services.
 
@@ -13,9 +11,7 @@ The application demonstrates antivirus architecture through signature-based thre
 
 SentinelShield was developed across 40 structured development phases as an advanced personal technology portfolio project, combining cybersecurity, software engineering, database management, and Windows system administration.
 
-============================================================
 KEY FEATURES
-============================================================
 
 SECURITY DASHBOARD
 
