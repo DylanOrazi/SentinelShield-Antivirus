@@ -3,7 +3,7 @@ Version 1.0.0
 Developed by Dylan Orazi
 Cybersecurity / Software Engineering
 
-PROJECT OVERVIEW
+PROJECT OVERVIEW:
 
 SentinelShield Antivirus is a Windows-based cybersecurity application developed using C#, .NET 10, Windows Forms, SQLite, and Windows Services.
 
@@ -11,7 +11,7 @@ The application demonstrates antivirus architecture through signature-based thre
 
 SentinelShield was developed across 40 structured development phases as an advanced personal technology portfolio project, combining cybersecurity, software engineering, database management, and Windows system administration.
 
-KEY FEATURES
+KEY FEATURES:
 
 SECURITY DASHBOARD
 
@@ -90,9 +90,7 @@ APPLICATION SETTINGS
 - Manage individual file exclusions
 - Manage folder exclusions
 
-============================================================
-TECHNOLOGIES USED
-============================================================
+TECHNOLOGIES USED:
 
 - C#
 - .NET 10
@@ -108,9 +106,7 @@ TECHNOLOGIES USED
 - Visual Studio
 - Object-Oriented Programming
 
-============================================================
-APPLICATION ARCHITECTURE
-============================================================
+APPLICATION ARCHITECTURE:
 
 SentinelShield uses a modular architecture that separates graphical interface functionality, file scanning, database operations, quarantine management, and background monitoring.
 
@@ -159,9 +155,7 @@ SentinelShield.Service
 - Security and activity logging
 - Watcher lifecycle management
 
-============================================================
-DETECTION ENGINE
-============================================================
+DETECTION ENGINE:
 
 SentinelShield combines multiple file inspection techniques to evaluate potentially suspicious files.
 
@@ -202,9 +196,7 @@ Heuristic classifications include:
 
 A heuristic warning does not necessarily indicate that a file contains malware.
 
-============================================================
-FALSE-POSITIVE CALIBRATION
-============================================================
+FALSE-POSITIVE CALIBRATION:
 
 During security testing, SentinelShield's original double-extension detection rule assigned unnecessary risk points to legitimate executable filenames containing multiple periods.
 
@@ -238,9 +230,7 @@ Additional testing included legitimate Windows executables, third-party applicat
 
 These results represent controlled testing and do not establish a comprehensive real-world false-positive rate.
 
-============================================================
-WINDOWS SERVICE
-============================================================
+WINDOWS SERVICE:
 
 Service Name:
 SentinelShieldService
@@ -271,9 +261,7 @@ SentinelShieldMonitoring
 
 The Windows Service allows SentinelShield to continue monitoring its designated directory even when the desktop application is closed.
 
-============================================================
-BACKGROUND SERVICE FILES
-============================================================
+BACKGROUND SERVICE FILES:
 
 service_status.txt
 
@@ -295,9 +283,7 @@ threat_alerts.log
 
 - Records detected threats and heuristic warnings.
 
-============================================================
-SYSTEM REQUIREMENTS
-============================================================
+SYSTEM REQUIREMENTS:
 
 Operating System:
 Windows operating system supported by .NET 10
@@ -319,9 +305,7 @@ Visual Studio
 
 Visual Studio is not required to run the published application.
 
-============================================================
-HOW TO RUN
-============================================================
+HOW TO RUN:
 
 RUNNING THE PUBLISHED APPLICATION
 
@@ -363,9 +347,7 @@ RUNNING FROM SOURCE CODE
 
 8. Start the application.
 
-============================================================
-RELEASE PACKAGE STRUCTURE
-============================================================
+RELEASE PACKAGE STRUCTURE:
 
 SentinelShield-v1.0.0
     Application
@@ -382,9 +364,7 @@ SentinelShield-v1.0.0
 
 Both the desktop application and Windows Service are published using Release configuration for Windows x64.
 
-============================================================
-SECURITY AND FUNCTIONALITY TESTING
-============================================================
+SECURITY AND FUNCTIONALITY TESTING:
 
 The following functionality was tested during development:
 
@@ -419,9 +399,7 @@ The following functionality was tested during development:
 
 All controlled threat detection tests were performed using harmless test files.
 
-============================================================
-SCREENSHOTS
-============================================================
+SCREENSHOTS:
 
 Application screenshots are available in the Screenshots folder.
 
@@ -435,12 +413,8 @@ Application screenshots are available in the Screenshots folder.
 08_Exclusions.png
 09_Background_Scan_History.png
 10_Settings.png
-11_Background_Alerts.png
-12_Windows_Service.png
 
-============================================================
-KNOWN LIMITATIONS
-============================================================
+KNOWN LIMITATIONS:
 
 - The local threat signature database is limited in scope.
 
@@ -462,9 +436,7 @@ KNOWN LIMITATIONS
 
 - Standalone deployment has been verified on the development computer. Clean-machine installation testing remains outstanding.
 
-============================================================
-SKILLS DEMONSTRATED
-============================================================
+SKILLS DEMONSTRATED:
 
 - Cybersecurity application development
 - Antivirus architecture
@@ -488,27 +460,7 @@ SKILLS DEMONSTRATED
 - Technical documentation
 - Object-oriented software engineering
 
-============================================================
-FUTURE IMPROVEMENTS
-============================================================
-
-- Expanded malware signature database
-- Automated signature database updates
-- Advanced heuristic analysis
-- Enhanced executable inspection
-- Digital signature and publisher verification
-- Scheduled scanning
-- Configurable background monitoring locations
-- Recovery of missed filesystem events
-- Enhanced threat remediation workflows
-- Improved security reporting
-- Additional automated unit and integration tests
-- Dedicated application installer
-- Expanded deployment compatibility testing
-
-============================================================
-DISCLAIMER
-============================================================
+DISCLAIMER:
 
 SentinelShield Antivirus is an educational cybersecurity and software engineering portfolio project.
 
@@ -520,9 +472,7 @@ Users should maintain their existing antivirus protection when running SentinelS
 
 The application does not guarantee comprehensive malware detection, complete system protection, or prevention of all security threats.
 
-============================================================
-AUTHOR
-============================================================
+AUTHOR:
 
 Dylan Orazi
 
@@ -540,6 +490,4 @@ Version:
 Release:
 Initial Portfolio Release
 
-============================================================
-END OF README
-============================================================
+
